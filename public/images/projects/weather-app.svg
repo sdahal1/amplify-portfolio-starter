@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
+  <title id="t">Skyline Weather screenshot placeholder</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#2D5BE3"/>
+      <stop offset="1" stop-color="#15213A"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36E"/>
+      <stop offset="1" stop-color="#F6A93B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="1040" cy="120" r="260" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="1040" cy="120" r="170" fill="#FFFFFF" opacity="0.05"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <rect x="80" y="64" width="520" height="64" rx="32" fill="#FFFFFF" opacity="0.14"/>
+    <circle cx="124" cy="96" r="12" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M133 105l12 12" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <text x="164" y="106" font-size="28" opacity="0.85">Lisbon, Portugal</text>
+    <text x="80" y="210" font-size="30" opacity="0.8">Today</text>
+    <text x="72" y="380" font-size="190" font-weight="700" letter-spacing="-8">18°</text>
+    <text x="80" y="440" font-size="38" opacity="0.9">Partly cloudy, feels like 16°</text>
+    <circle cx="860" cy="300" r="96" fill="url(#sun)"/>
+    <path d="M760 382c0-42 34-76 76-76 30 0 56 17 68 42 8-3 16-4 24-4 38 0 68 30 68 68s-30 68-68 68H828c-38 0-68-30-68-68z" fill="#FFFFFF" opacity="0.95"/>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(80 540)">
+      <rect width="190" height="190" rx="28" fill="#FFFFFF" opacity="0.14"/>
+      <text x="95" y="44" font-size="26" fill="#FFFFFF" opacity="0.8">Mon</text>
+      <g transform="translate(0 -14)">
+        <circle cx="95" cy="98" r="26" fill="url(#sun)"/>
+      </g>
+      <text x="95" y="166" font-size="34" font-weight="700" fill="#FFFFFF">21°</text>
+    </g>
+    <g transform="translate(290 540)">
+      <rect width="190" height="190" rx="28" fill="#FFFFFF" opacity="0.14"/>
+      <text x="95" y="44" font-size="26" fill="#FFFFFF" opacity="0.8">Tue</text>
+      <g transform="translate(0 -14)">
+        <path d="M62 112c0-16 13-29 29-29 12 0 22 7 26 17 3-1 6-2 9-2 15 0 26 11 26 26s-11 26-26 26H88c-14 0-26-12-26-26z" fill="#FFFFFF"/>
+      </g>
+      <text x="95" y="166" font-size="34" font-weight="700" fill="#FFFFFF">17°</text>
+    </g>
+    <g transform="translate(500 540)">
+      <rect width="190" height="190" rx="28" fill="#FFFFFF" opacity="0.14"/>
+      <text x="95" y="44" font-size="26" fill="#FFFFFF" opacity="0.8">Wed</text>
+      <g transform="translate(0 -14)">
+        <path d="M62 104c0-16 13-29 29-29 12 0 22 7 26 17 3-1 6-2 9-2 15 0 26 11 26 26s-11 26-26 26H88c-14 0-26-12-26-26z" fill="#FFFFFF"/>
+        <path d="M82 134l-4 8M102 134l-4 8M122 134l-4 8" stroke="#9CC2FF" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <text x="95" y="166" font-size="34" font-weight="700" fill="#FFFFFF">14°</text>
+    </g>
+    <g transform="translate(710 540)">
+      <rect width="190" height="190" rx="28" fill="#FFFFFF" opacity="0.14"/>
+      <text x="95" y="44" font-size="26" fill="#FFFFFF" opacity="0.8">Thu</text>
+      <g transform="translate(0 -14)">
+        <circle cx="95" cy="98" r="26" fill="url(#sun)"/>
+      </g>
+      <text x="95" y="166" font-size="34" font-weight="700" fill="#FFFFFF">22°</text>
+    </g>
+    <g transform="translate(920 540)">
+      <rect width="190" height="190" rx="28" fill="#FFFFFF" opacity="0.14"/>
+      <text x="95" y="44" font-size="26" fill="#FFFFFF" opacity="0.8">Fri</text>
+      <g transform="translate(0 -14)">
+        <circle cx="82" cy="94" r="22" fill="url(#sun)"/>
+        <path d="M72 116c0-13 10-23 23-23 10 0 18 6 21 14 2-1 5-1 7-1 12 0 21 9 21 21s-9 21-21 21H93c-12 0-21-10-21-21z" fill="#FFFFFF"/>
+      </g>
+      <text x="95" y="166" font-size="34" font-weight="700" fill="#FFFFFF">19°</text>
+    </g>
+  </g>
+</svg>

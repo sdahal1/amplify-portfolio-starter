@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="t">
+  <title id="t">Focus Loop screenshot placeholder</title>
+  <rect width="1200" height="800" fill="#E9EFE6"/>
+  <rect x="0" y="0" width="1200" height="96" fill="#DCE5D8"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <circle cx="96" cy="48" r="18" fill="#2F7D5B"/>
+    <text x="128" y="58" font-size="28" font-weight="700" fill="#173B2C">Focus Loop</text>
+    <rect x="910" y="26" width="110" height="44" rx="22" fill="#2F7D5B"/>
+    <text x="965" y="56" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">Focus</text>
+    <text x="1080" y="56" font-size="22" fill="#4C6B5C" text-anchor="middle">Break</text>
+  </g>
+  <g transform="translate(420 430)">
+    <circle r="230" fill="#FFFFFF"/>
+    <circle r="190" fill="none" stroke="#DCE5D8" stroke-width="28"/>
+    <circle r="190" fill="none" stroke="#2F7D5B" stroke-width="28" stroke-linecap="round" stroke-dasharray="895 1194" transform="rotate(-90)"/>
+    <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle" fill="#173B2C">
+      <text y="30" font-size="104" font-weight="700" letter-spacing="-3">18:24</text>
+      <text y="86" font-size="28" fill="#4C6B5C">Session 3 of 4</text>
+    </g>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#173B2C">
+    <text x="760" y="250" font-size="30" font-weight="700">Today</text>
+    <circle cx="784" cy="306" r="18" fill="#2F7D5B"/>
+    <circle cx="840" cy="306" r="18" fill="#2F7D5B"/>
+    <circle cx="896" cy="306" r="18" fill="#2F7D5B"/>
+    <circle cx="952" cy="306" r="18" fill="none" stroke="#2F7D5B" stroke-width="4"/>
+    <text x="760" y="390" font-size="26" fill="#4C6B5C">Studied</text>
+    <text x="760" y="440" font-size="48" font-weight="700">1 h 15 min</text>
+    <rect x="760" y="520" width="170" height="68" rx="34" fill="#173B2C"/>
+    <text x="845" y="564" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pause</text>
+    <rect x="950" y="520" width="140" height="68" rx="34" fill="none" stroke="#173B2C" stroke-width="3"/>
+    <text x="1020" y="564" font-size="26" fill="#173B2C" text-anchor="middle">Skip</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="t">
+  <title id="t">Illustrated portrait placeholder</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DFE6FB"/>
+      <stop offset="1" stop-color="#B9C8F6"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect width="480" height="480" fill="url(#bg)"/>
+    <circle cx="380" cy="96" r="54" fill="#2D5BE3" opacity="0.18"/>
+    <path d="M70 480c8-104 78-164 170-164s162 60 170 164z" fill="#2D5BE3"/>
+    <path d="M196 300h88v40c0 24-20 40-44 40s-44-16-44-40z" fill="#E2A985"/>
+    <ellipse cx="240" cy="210" rx="82" ry="94" fill="#EDB893"/>
+    <path d="M154 200c-6-74 40-118 92-118 60 0 94 42 88 112-16-34-46-52-92-54-38-2-68 18-88 60z" fill="#15213A"/>
+    <circle cx="208" cy="222" r="7" fill="#15213A"/>
+    <circle cx="272" cy="222" r="7" fill="#15213A"/>
+    <path d="M216 262c14 12 34 12 48 0" fill="none" stroke="#15213A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M188 204h40M252 204h40" stroke="#15213A" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

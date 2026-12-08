@@ -1,6 +1,6 @@
 # AWS Amplify portfolio starter
 
-A portfolio site built with Vite, React, and React Router, ready to deploy with AWS Amplify. Clone it, deploy it to a live URL, then make it yours by editing two JSON files.
+A portfolio site built with Vite, React, and React Router, ready to deploy with AWS Amplify. Clone it, deploy it to a live URL, then make it yours by editing two JSON files and swapping in your own images.
 
 The site has four pages: home, projects, one page for each project, and about. It has no backend and no API keys, so it fits in the free AWS Amplify Basic plan.
 
@@ -83,8 +83,12 @@ To see what happens without it:
 
 ## Make it yours
 
-- Edit `src/data/profile.json` for your name, bio, skills, and links.
-- Edit `src/data/projects.json` for your projects. Each project's `slug` becomes its URL, such as `/projects/weather-app`.
+The site shows a sample student, Jordan Lee. Replace the sample content with yours:
+
+- Edit `src/data/profile.json` for your name, headline, bio, skills, timeline, email, and links.
+- Edit `src/data/projects.json` for your projects. Each project's `slug` becomes its URL, such as `/projects/weather-app`. Set `"featured": true` to show a project on the home page. Add `liveUrl` and `sourceUrl` to show buttons on the project page.
+- Replace the images in `public/images/`. Project images look best at 1200 by 800 pixels, and the portrait at a square size such as 480 by 480. Update `image` and `imageAlt` in `projects.json`, and `avatar` in `profile.json`, if you change the file names.
+- To change the colors or font, edit the variables at the top of `src/styles.css`.
 - Run `aws amplifygen3 deploy` again. Your changes go live in seconds.
 
 ## Deploy with a coding agent
@@ -134,12 +138,16 @@ If you renamed the app in `amplify.jsonc`, use that name instead.
 ```text
 amplify.jsonc          Amplify build settings and spa_fallback
 index.html             The one HTML page that Vite builds
-src/main.jsx           Starts React and React Router
+public/images/         Portrait and project images
+src/main.jsx           Starts React and React Router, loads the font
 src/App.jsx            The routes
 src/pages/             One component for each page
-src/components/        Layout and project card
+src/components/        Layout, project rows, tech tags, and social links
 src/data/              Your profile and projects
+src/styles.css         Design tokens and styles
 ```
+
+The font is [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque?trk=551ca555-cacd-46b2-b208-a024c643765c&sc_channel=el) (SIL Open Font License), installed with Fontsource. The icons are from [Phosphor Icons](https://phosphoricons.com/?trk=551ca555-cacd-46b2-b208-a024c643765c&sc_channel=el) (MIT License). The images are SVG illustrations made for this starter.
 
 ## License
 

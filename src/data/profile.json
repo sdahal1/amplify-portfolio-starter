@@ -1,14 +1,39 @@
 {
-  "name": "Your Name",
-  "role": "Student developer",
-  "tagline": "I build small web apps to learn new things, then ship them so other people can use them.",
+  "name": "Jordan Lee",
+  "role": "Computer science student and web developer",
+  "location": "Columbus, Ohio",
+  "status": "Open to summer 2027 internships",
+  "headline": "I build small web apps that solve everyday problems, and I ship every one of them.",
+  "email": "jordan@example.com",
+  "avatar": "/images/avatar.svg",
   "about": [
-    "Replace this paragraph with a few sentences about you: what you're studying, what you like to build, and what you're learning next.",
-    "Every page of this site reads from two files: src/data/profile.json and src/data/projects.json. Edit them, redeploy, and your changes are live."
+    "I'm a third-year computer science student who learns best by building. Most of my projects start as a problem I have myself, like forgetting what's in the fridge or losing track of study time.",
+    "Lately I've been learning how to take an app from my laptop to a real URL. Every project on this site is live, and each one taught me something I couldn't have learned from a tutorial."
   ],
-  "skills": ["JavaScript", "React", "HTML", "CSS", "Git"],
+  "skills": [
+    { "group": "Languages", "items": ["JavaScript", "TypeScript", "Python", "HTML", "CSS"] },
+    { "group": "Frameworks", "items": ["React", "React Router", "Vite", "Node.js"] },
+    { "group": "Tools", "items": ["Git", "AWS Amplify", "Figma", "VS Code"] }
+  ],
+  "timeline": [
+    {
+      "year": "2026",
+      "title": "Shipped my first deployed portfolio",
+      "detail": "Moved every project to a live URL with AWS Amplify."
+    },
+    {
+      "year": "2025",
+      "title": "Teaching assistant, Intro to Web Development",
+      "detail": "Helped 40 first-year students debug their first HTML and CSS projects."
+    },
+    {
+      "year": "2024",
+      "title": "Started a B.S. in Computer Science",
+      "detail": "Ohio State University, expected graduation in 2028."
+    }
+  ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/" }
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/" }
   ]
 }
