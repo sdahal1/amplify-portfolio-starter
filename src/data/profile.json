@@ -1,0 +1,14 @@
+{
+  "name": "Your Name",
+  "role": "Student developer",
+  "tagline": "I build small web apps to learn new things, then ship them so other people can use them.",
+  "about": [
+    "Replace this paragraph with a few sentences about you: what you're studying, what you like to build, and what you're learning next.",
+    "Every page of this site reads from two files: src/data/profile.json and src/data/projects.json. Edit them, redeploy, and your changes are live."
+  ],
+  "skills": ["JavaScript", "React", "HTML", "CSS", "Git"],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/" }
+  ]
+}

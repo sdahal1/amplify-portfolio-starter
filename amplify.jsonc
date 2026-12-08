@@ -1,0 +1,29 @@
+{
+  "name": "amplify-portfolio-starter",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+
+  // This site has one HTML page, index.html. React Router picks the page
+  // to show in the browser. When a visitor opens or refreshes a link such
+  // as /projects, Amplify looks for a file at that path, finds none, and
+  // serves index.html instead because of this line. React Router then
+  // shows the right page.
+  //
+  // Try it: comment out the next line, run `aws amplifygen3 deploy`, and
+  // refresh /projects. You get a plain "Not Found" page. Put the line
+  // back and deploy again to fix it.
+  //
+  // Running `aws amplifygen3 local init` again rewrites this file and
+  // removes this line and these comments, so add them back afterward.
+  "spa_fallback": "/index.html"
+
+  // Backend config (disabled for this --type; enable with `aws amplifygen3 local init --type fullstack`):
+  // "backend": {}
+}

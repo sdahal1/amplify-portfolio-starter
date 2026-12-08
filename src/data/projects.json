@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "weather-app",
+    "title": "Weather app",
+    "summary": "Search for a city and see the forecast for the next five days.",
+    "description": "A sample project. Replace it with one of yours: what it does, why you built it, and one thing you learned while building it.",
+    "tech": ["React", "Fetch API", "CSS Grid"],
+    "featured": true
+  },
+  {
+    "slug": "study-timer",
+    "title": "Study timer",
+    "summary": "A focus timer that tracks how many study sessions you finish each day.",
+    "description": "A sample project. Replace it with one of yours: what it does, why you built it, and one thing you learned while building it.",
+    "tech": ["JavaScript", "localStorage"],
+    "featured": true
+  },
+  {
+    "slug": "recipe-finder",
+    "title": "Recipe finder",
+    "summary": "Type the ingredients you have and get recipes you can make with them.",
+    "description": "A sample project. Replace it with one of yours: what it does, why you built it, and one thing you learned while building it.",
+    "tech": ["React", "React Router"],
+    "featured": false
+  }
+]
