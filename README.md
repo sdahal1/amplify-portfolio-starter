@@ -1,4 +1,6 @@
-# AWS Amplify portfolio starter
+# Portfolio sample for AWS Amplify
+
+This sample works with AWS Amplify.
 
 A portfolio site built with Vite, React, and React Router, ready to deploy with AWS Amplify. Clone it, deploy it to a live URL, then make it yours by editing two JSON files and swapping in your own images.
 
@@ -15,8 +17,8 @@ The site has four pages: home, projects, one page for each project, and about. I
 ## Run it on your computer
 
 ```bash
-git clone https://github.com/sdahal1/amplify-portfolio-starter.git
-cd amplify-portfolio-starter
+git clone https://github.com/sdahal1/portfolio-sample-aws-amplify.git
+cd portfolio-sample-aws-amplify
 npm install
 npm run dev
 ```
@@ -148,6 +150,10 @@ src/styles.css         Design tokens and styles
 ```
 
 The font is [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque?trk=551ca555-cacd-46b2-b208-a024c643765c&sc_channel=el) (SIL Open Font License), installed with Fontsource. The icons are from [Phosphor Icons](https://phosphoricons.com/?trk=551ca555-cacd-46b2-b208-a024c643765c&sc_channel=el) (MIT License). The images are SVG illustrations made for this starter.
+
+## Support
+
+This is sample code, provided "as is." It is not an Amazon supported project and is not officially supported by Amazon.
 
 ## License
 
